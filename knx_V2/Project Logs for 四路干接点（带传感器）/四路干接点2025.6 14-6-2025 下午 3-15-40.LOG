@@ -1,0 +1,41 @@
+Removed Pin From Net: NetName=3.3V Pin=C15-1
+Removed Pin From Net: NetName=GND Pin=C15-2
+Removed Pin From Net: NetName=GND Pin=C16-1
+Removed Pin From Net: NetName=3.3V Pin=C16-2
+Removed Pin From Net: NetName=GND Pin=C17-1
+Removed Pin From Net: NetName=3.3V Pin=C17-2
+Removed Pin From Net: NetName=VCC_5_OR_12V_SW_GPIO Pin=Q1-1
+Removed Pin From Net: NetName=VCC_5_OR_12V_SW_GPIO Pin=R1-2
+Removed Pin From Net: NetName=12V/5V_IN Pin=U2-1
+Removed Member From Class: ClassName=SCH1.2025.6.12 Member=C15
+Removed Member From Class: ClassName=SCH1.2025.6.12 Member=C16
+Removed Member From Class: ClassName=SCH1.2025.6.12 Member=C17
+Change Component Footprint: Designator=Q1 Old Footprint=SOT-23 New Footprint=SOT-23(SOT-23-3)
+Change Component Comment : Designator=Q1 Old Comment=SS8050 New Comment=AO3400
+Change component parameters: Designator = "Q1" ("Q1"); Footprint = "SOT-23"; UniqueID = "\HJBJWZCL" ("\HJBJWZCL")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer Link"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.irf.com/"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DatasheetVersion"; Value = "PD-9.814"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Note"; Value = "Pin 2 is electrically connected to pin 4."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "TO, Thru-Hole, Vertical, Heatsink Mounted; 3 In-Line Leads; Pitch 2.54 mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "TO-220AB"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageVersion"; Value = "Feb-1997"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=R53(0603_R)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_23517.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C22790"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VCC_5_OR_12V_SW_GPIO Pin=R53-1
+Added Pin To Net: NetName=3.3V Pin=U2-1
+Added Pin To Net: NetName=NetQ1_1 Pin=Q1-1
+Added Pin To Net: NetName=NetQ1_1 Pin=R1-2
+Added Pin To Net: NetName=NetQ1_1 Pin=R53-2
+Added Net: Name=NetQ1_1
+Added Member To Class: ClassName=SCH1.2025.6.12 Member=Component Q1 AO3400
+Added Member To Class: ClassName=SCH1.2025.6.12 Member=Component R53 2K/1%

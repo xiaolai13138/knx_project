@@ -1,0 +1,2 @@
+Removed Pin From Net: NetName=VDDHV Pin=U2-1
+Added Pin To Net: NetName=12V/5V_IN Pin=U2-1

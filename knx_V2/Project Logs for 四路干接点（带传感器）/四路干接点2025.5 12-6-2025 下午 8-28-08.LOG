@@ -1,0 +1,4 @@
+Change Component Footprint: Designator=U2 Old Footprint=STKNX New Footprint=QFN-24_4x4x05P
+Change Class Name : Old Net Name=SCH1.2025.4.30 New Net Name=SCH1.2025.5.26
+Change Class Name : Old Net Name=SCH2.2025.4.30 New Net Name=SCH2.2025.5.26
+Added Member To Class: ClassName=SCH1.2025.5.26 Member=Component U2 ST-STKNX

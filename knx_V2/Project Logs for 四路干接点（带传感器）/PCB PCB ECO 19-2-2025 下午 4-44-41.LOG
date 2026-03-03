@@ -1,0 +1,431 @@
+Added Pin To Net: NetName=3.3V3 Pin=C3-2
+Added Pin To Net: NetName=3.3V3 Pin=C4-2
+Added Pin To Net: NetName=3.3V3 Pin=L1-2
+Added Pin To Net: NetName=3.3V3 Pin=R7-1
+Added Pin To Net: NetName=3.3V3 Pin=U1-4
+Added Pin To Net: NetName=3.3V3 Pin=U1-5
+Added Pin To Net: NetName=3.3V3 Pin=U1-6
+Added Net: Name=3.3V3
+Added Pin To Net: NetName=3.3V Pin=C14-1
+Added Pin To Net: NetName=3.3V Pin=C15-1
+Added Pin To Net: NetName=3.3V Pin=C16-2
+Added Pin To Net: NetName=3.3V Pin=C17-2
+Added Pin To Net: NetName=3.3V Pin=L1-1
+Added Pin To Net: NetName=3.3V Pin=L4-1
+Added Pin To Net: NetName=3.3V Pin=P1-1
+Added Pin To Net: NetName=3.3V Pin=P2-1
+Added Pin To Net: NetName=3.3V Pin=SW1-6
+Added Pin To Net: NetName=3.3V Pin=U2-1
+Added Pin To Net: NetName=3.3V Pin=U2-20
+Added Net: Name=3.3V
+Added Pin To Net: NetName=12V/5V_IN Pin=C2-1
+Added Pin To Net: NetName=12V/5V_IN Pin=C7-1
+Added Pin To Net: NetName=12V/5V_IN Pin=C9-1
+Added Pin To Net: NetName=12V/5V_IN Pin=C10-2
+Added Pin To Net: NetName=12V/5V_IN Pin=C11-2
+Added Pin To Net: NetName=12V/5V_IN Pin=D5-1
+Added Pin To Net: NetName=12V/5V_IN Pin=L2-2
+Added Pin To Net: NetName=12V/5V_IN Pin=R4-1
+Added Net: Name=12V/5V_IN
+Added Pin To Net: NetName=12V/5V_OUT Pin=C25-1
+Added Pin To Net: NetName=12V/5V_OUT Pin=U3-3
+Added Pin To Net: NetName=12V/5V_OUT Pin=XS2-5
+Added Net: Name=12V/5V_OUT
+Added Pin To Net: NetName=BUS+ Pin=J1-1
+Added Pin To Net: NetName=BUS+ Pin=L3-2
+Added Net: Name=BUS+
+Added Pin To Net: NetName=BUS- Pin=J1-2
+Added Pin To Net: NetName=BUS- Pin=L3-1
+Added Net: Name=BUS-
+Added Pin To Net: NetName=FB Pin=C2-2
+Added Pin To Net: NetName=FB Pin=R4-2
+Added Pin To Net: NetName=FB Pin=R5-1
+Added Pin To Net: NetName=FB Pin=R6-1
+Added Pin To Net: NetName=FB Pin=U2-18
+Added Net: Name=FB
+Added Pin To Net: NetName=G_LED Pin=R3-2
+Added Pin To Net: NetName=G_LED Pin=U1-44
+Added Net: Name=G_LED
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=GND Pin=C4-1
+Added Pin To Net: NetName=GND Pin=C5-1
+Added Pin To Net: NetName=GND Pin=C7-2
+Added Pin To Net: NetName=GND Pin=C8-2
+Added Pin To Net: NetName=GND Pin=C9-2
+Added Pin To Net: NetName=GND Pin=C10-1
+Added Pin To Net: NetName=GND Pin=C11-1
+Added Pin To Net: NetName=GND Pin=C12-2
+Added Pin To Net: NetName=GND Pin=C14-2
+Added Pin To Net: NetName=GND Pin=C15-2
+Added Pin To Net: NetName=GND Pin=C16-1
+Added Pin To Net: NetName=GND Pin=C17-1
+Added Pin To Net: NetName=GND Pin=C19-2
+Added Pin To Net: NetName=GND Pin=C20-1
+Added Pin To Net: NetName=GND Pin=C23-2
+Added Pin To Net: NetName=GND Pin=C24-1
+Added Pin To Net: NetName=GND Pin=C25-2
+Added Pin To Net: NetName=GND Pin=C26-1
+Added Pin To Net: NetName=GND Pin=C27-1
+Added Pin To Net: NetName=GND Pin=C28-1
+Added Pin To Net: NetName=GND Pin=C29-1
+Added Pin To Net: NetName=GND Pin=C30-1
+Added Pin To Net: NetName=GND Pin=C31-1
+Added Pin To Net: NetName=GND Pin=D3-A
+Added Pin To Net: NetName=GND Pin=D4-1
+Added Pin To Net: NetName=GND Pin=L3-4
+Added Pin To Net: NetName=GND Pin=P1-4
+Added Pin To Net: NetName=GND Pin=P2-4
+Added Pin To Net: NetName=GND Pin=P3-3
+Added Pin To Net: NetName=GND Pin=Q1-2
+Added Pin To Net: NetName=GND Pin=R2-1
+Added Pin To Net: NetName=GND Pin=R6-2
+Added Pin To Net: NetName=GND Pin=R11-1
+Added Pin To Net: NetName=GND Pin=R12-1
+Added Pin To Net: NetName=GND Pin=R16-2
+Added Pin To Net: NetName=GND Pin=R41-1
+Added Pin To Net: NetName=GND Pin=R43-2
+Added Pin To Net: NetName=GND Pin=R45-2
+Added Pin To Net: NetName=GND Pin=R46-1
+Added Pin To Net: NetName=GND Pin=R47-1
+Added Pin To Net: NetName=GND Pin=R49-2
+Added Pin To Net: NetName=GND Pin=R51-2
+Added Pin To Net: NetName=GND Pin=R52-1
+Added Pin To Net: NetName=GND Pin=SW1-4
+Added Pin To Net: NetName=GND Pin=U1-7
+Added Pin To Net: NetName=GND Pin=U2-4
+Added Pin To Net: NetName=GND Pin=U2-12
+Added Pin To Net: NetName=GND Pin=U2-16
+Added Pin To Net: NetName=GND Pin=U2-22
+Added Pin To Net: NetName=GND Pin=V1-K
+Added Pin To Net: NetName=GND Pin=XS1-1
+Added Pin To Net: NetName=GND Pin=Y1-2
+Added Pin To Net: NetName=GND Pin=Y1-4
+Added Pin To Net: NetName=GND Pin=ZD1-1
+Added Pin To Net: NetName=GND Pin=ZD2-1
+Added Pin To Net: NetName=GND Pin=ZD3-1
+Added Pin To Net: NetName=GND Pin=ZD4-1
+Added Pin To Net: NetName=GND Pin=ZD5-1
+Added Pin To Net: NetName=GND Pin=ZD6-1
+Added Pin To Net: NetName=GND Pin=ZD7-1
+Added Pin To Net: NetName=GND Pin=ZD8-1
+Added Net: Name=GND
+Added Pin To Net: NetName=KEY_1_GPIO Pin=R36-2
+Added Pin To Net: NetName=KEY_1_GPIO Pin=U1-22
+Added Net: Name=KEY_1_GPIO
+Added Pin To Net: NetName=KEY_1_IN Pin=R32-1
+Added Pin To Net: NetName=KEY_1_IN Pin=XS1-2
+Added Pin To Net: NetName=KEY_1_IN Pin=ZD4-2
+Added Net: Name=KEY_1_IN
+Added Pin To Net: NetName=KEY_2_GPIO Pin=R35-2
+Added Pin To Net: NetName=KEY_2_GPIO Pin=U1-23
+Added Net: Name=KEY_2_GPIO
+Added Pin To Net: NetName=KEY_2_IN Pin=R31-1
+Added Pin To Net: NetName=KEY_2_IN Pin=XS1-3
+Added Pin To Net: NetName=KEY_2_IN Pin=ZD3-2
+Added Net: Name=KEY_2_IN
+Added Pin To Net: NetName=KEY_3_GPIO Pin=R34-2
+Added Pin To Net: NetName=KEY_3_GPIO Pin=U1-24
+Added Net: Name=KEY_3_GPIO
+Added Pin To Net: NetName=KEY_3_IN Pin=R30-1
+Added Pin To Net: NetName=KEY_3_IN Pin=XS1-4
+Added Pin To Net: NetName=KEY_3_IN Pin=ZD2-2
+Added Net: Name=KEY_3_IN
+Added Pin To Net: NetName=KEY_4_GPIO Pin=R33-2
+Added Pin To Net: NetName=KEY_4_GPIO Pin=U1-25
+Added Net: Name=KEY_4_GPIO
+Added Pin To Net: NetName=KEY_4_IN Pin=R29-1
+Added Pin To Net: NetName=KEY_4_IN Pin=XS1-5
+Added Pin To Net: NetName=KEY_4_IN Pin=ZD1-2
+Added Net: Name=KEY_4_IN
+Added Pin To Net: NetName=KNX_RX Pin=U1-29
+Added Pin To Net: NetName=KNX_RX Pin=U2-23
+Added Net: Name=KNX_RX
+Added Pin To Net: NetName=KNX_TX Pin=C22-1
+Added Pin To Net: NetName=KNX_TX Pin=R12-2
+Added Pin To Net: NetName=KNX_TX Pin=U1-18
+Added Net: Name=KNX_TX
+Added Pin To Net: NetName=LED_1_IN_GPIO Pin=R25-2
+Added Pin To Net: NetName=LED_1_IN_GPIO Pin=U1-38
+Added Net: Name=LED_1_IN_GPIO
+Added Pin To Net: NetName=LED_1_IN Pin=R37-1
+Added Pin To Net: NetName=LED_1_IN Pin=U4-3
+Added Pin To Net: NetName=LED_1_IN Pin=XS2-1
+Added Pin To Net: NetName=LED_1_IN Pin=ZD5-2
+Added Net: Name=LED_1_IN
+Added Pin To Net: NetName=LED_1_OUT_PWM Pin=R44-1
+Added Pin To Net: NetName=LED_1_OUT_PWM Pin=R45-1
+Added Pin To Net: NetName=LED_1_OUT_PWM Pin=U1-26
+Added Net: Name=LED_1_OUT_PWM
+Added Pin To Net: NetName=LED_2_IN_GPIO Pin=R26-2
+Added Pin To Net: NetName=LED_2_IN_GPIO Pin=U1-39
+Added Net: Name=LED_2_IN_GPIO
+Added Pin To Net: NetName=LED_2_IN Pin=R38-1
+Added Pin To Net: NetName=LED_2_IN Pin=U4-6
+Added Pin To Net: NetName=LED_2_IN Pin=XS2-2
+Added Pin To Net: NetName=LED_2_IN Pin=ZD6-2
+Added Net: Name=LED_2_IN
+Added Pin To Net: NetName=LED_2_OUT_PWM Pin=R42-2
+Added Pin To Net: NetName=LED_2_OUT_PWM Pin=R43-1
+Added Pin To Net: NetName=LED_2_OUT_PWM Pin=U1-27
+Added Net: Name=LED_2_OUT_PWM
+Added Pin To Net: NetName=LED_3_IN_GPIO Pin=R27-2
+Added Pin To Net: NetName=LED_3_IN_GPIO Pin=U1-40
+Added Net: Name=LED_3_IN_GPIO
+Added Pin To Net: NetName=LED_3_IN Pin=R39-1
+Added Pin To Net: NetName=LED_3_IN Pin=U5-3
+Added Pin To Net: NetName=LED_3_IN Pin=XS2-3
+Added Pin To Net: NetName=LED_3_IN Pin=ZD7-2
+Added Net: Name=LED_3_IN
+Added Pin To Net: NetName=LED_3_OUT_PWM Pin=R50-1
+Added Pin To Net: NetName=LED_3_OUT_PWM Pin=R51-1
+Added Pin To Net: NetName=LED_3_OUT_PWM Pin=U1-48
+Added Net: Name=LED_3_OUT_PWM
+Added Pin To Net: NetName=LED_4_IN_GPIO Pin=R28-2
+Added Pin To Net: NetName=LED_4_IN_GPIO Pin=U1-41
+Added Net: Name=LED_4_IN_GPIO
+Added Pin To Net: NetName=LED_4_IN Pin=R40-1
+Added Pin To Net: NetName=LED_4_IN Pin=U5-6
+Added Pin To Net: NetName=LED_4_IN Pin=XS2-4
+Added Pin To Net: NetName=LED_4_IN Pin=ZD8-2
+Added Net: Name=LED_4_IN
+Added Pin To Net: NetName=LED_4_OUT_PWM Pin=R48-2
+Added Pin To Net: NetName=LED_4_OUT_PWM Pin=R49-1
+Added Pin To Net: NetName=LED_4_OUT_PWM Pin=U1-47
+Added Net: Name=LED_4_OUT_PWM
+Added Pin To Net: NetName=NetC1_1 Pin=C1-1
+Added Pin To Net: NetName=NetC1_1 Pin=U2-17
+Added Net: Name=NetC1_1
+Added Pin To Net: NetName=NetC6_1 Pin=C6-1
+Added Pin To Net: NetName=NetC6_1 Pin=U2-13
+Added Net: Name=NetC6_1
+Added Pin To Net: NetName=NetC6_2 Pin=C6-2
+Added Pin To Net: NetName=NetC6_2 Pin=C18-2
+Added Pin To Net: NetName=NetC6_2 Pin=D2-2
+Added Pin To Net: NetName=NetC6_2 Pin=R8-1
+Added Pin To Net: NetName=NetC6_2 Pin=U2-11
+Added Net: Name=NetC6_2
+Added Pin To Net: NetName=NetC8_1 Pin=C8-1
+Added Pin To Net: NetName=NetC8_1 Pin=U2-8
+Added Net: Name=NetC8_1
+Added Pin To Net: NetName=NetC13_1 Pin=C13-1
+Added Pin To Net: NetName=NetC13_1 Pin=C19-1
+Added Pin To Net: NetName=NetC13_1 Pin=U2-7
+Added Net: Name=NetC13_1
+Added Pin To Net: NetName=NetC18_1 Pin=C18-1
+Added Pin To Net: NetName=NetC18_1 Pin=D4-2
+Added Pin To Net: NetName=NetC18_1 Pin=U2-2
+Added Net: Name=NetC18_1
+Added Pin To Net: NetName=NetC21_1 Pin=C21-1
+Added Pin To Net: NetName=NetC21_1 Pin=R9-1
+Added Net: Name=NetC21_1
+Added Pin To Net: NetName=NetC21_2 Pin=C21-2
+Added Pin To Net: NetName=NetC21_2 Pin=D2-1
+Added Pin To Net: NetName=NetC21_2 Pin=D3-C
+Added Pin To Net: NetName=NetC21_2 Pin=L3-3
+Added Pin To Net: NetName=NetC21_2 Pin=R11-2
+Added Net: Name=NetC21_2
+Added Pin To Net: NetName=NetC22_2 Pin=C22-2
+Added Pin To Net: NetName=NetC22_2 Pin=U2-24
+Added Net: Name=NetC22_2
+Added Pin To Net: NetName=NetC23_1 Pin=C23-1
+Added Pin To Net: NetName=NetC23_1 Pin=R10-1
+Added Net: Name=NetC23_1
+Added Pin To Net: NetName=NetC24_2 Pin=C24-2
+Added Pin To Net: NetName=NetC24_2 Pin=SW1-2
+Added Net: Name=NetC24_2
+Added Pin To Net: NetName=NetD1_1 Pin=D1-1
+Added Pin To Net: NetName=NetD1_1 Pin=U2-10
+Added Net: Name=NetD1_1
+Added Pin To Net: NetName=NetD5_2 Pin=D5-2
+Added Pin To Net: NetName=NetD5_2 Pin=R13-2
+Added Pin To Net: NetName=NetD5_2 Pin=R14-2
+Added Pin To Net: NetName=NetD5_2 Pin=U3-1
+Added Net: Name=NetD5_2
+Added Pin To Net: NetName=NetD6_1 Pin=D6-1
+Added Pin To Net: NetName=NetD6_1 Pin=R33-1
+Added Net: Name=NetD6_1
+Added Pin To Net: NetName=NetD6_2 Pin=D6-2
+Added Pin To Net: NetName=NetD6_2 Pin=R29-2
+Added Net: Name=NetD6_2
+Added Pin To Net: NetName=NetD7_1 Pin=D7-1
+Added Pin To Net: NetName=NetD7_1 Pin=R34-1
+Added Net: Name=NetD7_1
+Added Pin To Net: NetName=NetD7_2 Pin=D7-2
+Added Pin To Net: NetName=NetD7_2 Pin=R30-2
+Added Net: Name=NetD7_2
+Added Pin To Net: NetName=NetD8_1 Pin=D8-1
+Added Pin To Net: NetName=NetD8_1 Pin=R35-1
+Added Net: Name=NetD8_1
+Added Pin To Net: NetName=NetD8_2 Pin=D8-2
+Added Pin To Net: NetName=NetD8_2 Pin=R31-2
+Added Net: Name=NetD8_2
+Added Pin To Net: NetName=NetD9_1 Pin=D9-1
+Added Pin To Net: NetName=NetD9_1 Pin=R36-1
+Added Net: Name=NetD9_1
+Added Pin To Net: NetName=NetD9_2 Pin=D9-2
+Added Pin To Net: NetName=NetD9_2 Pin=R32-2
+Added Net: Name=NetD9_2
+Added Pin To Net: NetName=NetD10_1 Pin=D10-1
+Added Pin To Net: NetName=NetD10_1 Pin=R19-2
+Added Pin To Net: NetName=NetD10_1 Pin=R25-1
+Added Net: Name=NetD10_1
+Added Pin To Net: NetName=NetD10_2 Pin=D10-2
+Added Pin To Net: NetName=NetD10_2 Pin=R37-2
+Added Net: Name=NetD10_2
+Added Pin To Net: NetName=NetD11_1 Pin=D11-1
+Added Pin To Net: NetName=NetD11_1 Pin=R20-2
+Added Pin To Net: NetName=NetD11_1 Pin=R26-1
+Added Net: Name=NetD11_1
+Added Pin To Net: NetName=NetD11_2 Pin=D11-2
+Added Pin To Net: NetName=NetD11_2 Pin=R38-2
+Added Net: Name=NetD11_2
+Added Pin To Net: NetName=NetD12_1 Pin=D12-1
+Added Pin To Net: NetName=NetD12_1 Pin=R21-2
+Added Pin To Net: NetName=NetD12_1 Pin=R27-1
+Added Net: Name=NetD12_1
+Added Pin To Net: NetName=NetD12_2 Pin=D12-2
+Added Pin To Net: NetName=NetD12_2 Pin=R39-2
+Added Net: Name=NetD12_2
+Added Pin To Net: NetName=NetD13_1 Pin=D13-1
+Added Pin To Net: NetName=NetD13_1 Pin=R22-2
+Added Pin To Net: NetName=NetD13_1 Pin=R28-1
+Added Net: Name=NetD13_1
+Added Pin To Net: NetName=NetD13_2 Pin=D13-2
+Added Pin To Net: NetName=NetD13_2 Pin=R40-2
+Added Net: Name=NetD13_2
+Added Pin To Net: NetName=NetL2_1 Pin=L2-1
+Added Pin To Net: NetName=NetL2_1 Pin=U2-15
+Added Net: Name=NetL2_1
+Added Pin To Net: NetName=NetQ1_3 Pin=Q1-3
+Added Pin To Net: NetName=NetQ1_3 Pin=R5-2
+Added Net: Name=NetQ1_3
+Added Pin To Net: NetName=NetR1_1 Pin=R1-1
+Added Pin To Net: NetName=NetR1_1 Pin=V1-A2
+Added Net: Name=NetR1_1
+Added Pin To Net: NetName=NetR3_1 Pin=R3-1
+Added Pin To Net: NetName=NetR3_1 Pin=V1-A1
+Added Net: Name=NetR3_1
+Added Pin To Net: NetName=NetR8_2 Pin=R8-2
+Added Pin To Net: NetName=NetR8_2 Pin=U2-3
+Added Net: Name=NetR8_2
+Added Pin To Net: NetName=NetR9_2 Pin=R9-2
+Added Pin To Net: NetName=NetR9_2 Pin=U2-5
+Added Net: Name=NetR9_2
+Added Pin To Net: NetName=NetR10_2 Pin=R10-2
+Added Pin To Net: NetName=NetR10_2 Pin=U2-6
+Added Net: Name=NetR10_2
+Added Pin To Net: NetName=NetR13_1 Pin=R13-1
+Added Pin To Net: NetName=NetR13_1 Pin=U3-2
+Added Pin To Net: NetName=NetR13_1 Pin=U3-4
+Added Net: Name=NetR13_1
+Added Pin To Net: NetName=NetR14_1 Pin=R14-1
+Added Pin To Net: NetName=NetR14_1 Pin=R16-1
+Added Pin To Net: NetName=NetR14_1 Pin=U3-5
+Added Pin To Net: NetName=NetR14_1 Pin=U3-6
+Added Net: Name=NetR14_1
+Added Pin To Net: NetName=NetR15_2 Pin=R15-2
+Added Pin To Net: NetName=NetR15_2 Pin=SW1-5
+Added Net: Name=NetR15_2
+Added Pin To Net: NetName=NetR41_2 Pin=R41-2
+Added Pin To Net: NetName=NetR41_2 Pin=U4-1
+Added Net: Name=NetR41_2
+Added Pin To Net: NetName=NetR42_1 Pin=R42-1
+Added Pin To Net: NetName=NetR42_1 Pin=U4-2
+Added Net: Name=NetR42_1
+Added Pin To Net: NetName=NetR44_2 Pin=R44-2
+Added Pin To Net: NetName=NetR44_2 Pin=U4-5
+Added Net: Name=NetR44_2
+Added Pin To Net: NetName=NetR46_2 Pin=R46-2
+Added Pin To Net: NetName=NetR46_2 Pin=U4-4
+Added Net: Name=NetR46_2
+Added Pin To Net: NetName=NetR47_2 Pin=R47-2
+Added Pin To Net: NetName=NetR47_2 Pin=U5-1
+Added Net: Name=NetR47_2
+Added Pin To Net: NetName=NetR48_1 Pin=R48-1
+Added Pin To Net: NetName=NetR48_1 Pin=U5-2
+Added Net: Name=NetR48_1
+Added Pin To Net: NetName=NetR50_2 Pin=R50-2
+Added Pin To Net: NetName=NetR50_2 Pin=U5-5
+Added Net: Name=NetR50_2
+Added Pin To Net: NetName=NetR52_2 Pin=R52-2
+Added Pin To Net: NetName=NetR52_2 Pin=U5-4
+Added Net: Name=NetR52_2
+Added Pin To Net: NetName=NRST Pin=C20-2
+Added Pin To Net: NetName=NRST Pin=R7-2
+Added Pin To Net: NetName=NRST Pin=U1-10
+Added Net: Name=NRST
+Added Pin To Net: NetName=NTC_1_IN Pin=P3-1
+Added Pin To Net: NetName=NTC_1_IN Pin=R17-2
+Added Pin To Net: NetName=NTC_1_IN Pin=R23-2
+Added Net: Name=NTC_1_IN
+Added Pin To Net: NetName=NTC_1_VOL-AD Pin=C28-2
+Added Pin To Net: NetName=NTC_1_VOL-AD Pin=R23-1
+Added Pin To Net: NetName=NTC_1_VOL-AD Pin=U1-20
+Added Net: Name=NTC_1_VOL-AD
+Added Pin To Net: NetName=NTC_2_IN Pin=P3-2
+Added Pin To Net: NetName=NTC_2_IN Pin=R18-1
+Added Pin To Net: NetName=NTC_2_IN Pin=R24-2
+Added Net: Name=NTC_2_IN
+Added Pin To Net: NetName=NTC_2_VOL-AD Pin=C29-2
+Added Pin To Net: NetName=NTC_2_VOL-AD Pin=R24-1
+Added Pin To Net: NetName=NTC_2_VOL-AD Pin=U1-21
+Added Net: Name=NTC_2_VOL-AD
+Added Pin To Net: NetName=OSC_IN Pin=C26-2
+Added Pin To Net: NetName=OSC_IN Pin=U1-8
+Added Pin To Net: NetName=OSC_IN Pin=Y1-1
+Added Net: Name=OSC_IN
+Added Pin To Net: NetName=OSC_OUT Pin=C27-2
+Added Pin To Net: NetName=OSC_OUT Pin=U1-9
+Added Pin To Net: NetName=OSC_OUT Pin=Y1-3
+Added Net: Name=OSC_OUT
+Added Pin To Net: NetName=POWD Pin=U1-15
+Added Pin To Net: NetName=POWD Pin=U2-19
+Added Net: Name=POWD
+Added Pin To Net: NetName=PROGRAM_KEY Pin=SW1-1
+Added Pin To Net: NetName=PROGRAM_KEY Pin=U1-12
+Added Net: Name=PROGRAM_KEY
+Added Pin To Net: NetName=PROGRAM_LED Pin=R15-1
+Added Pin To Net: NetName=PROGRAM_LED Pin=U1-11
+Added Net: Name=PROGRAM_LED
+Added Pin To Net: NetName=R_LED Pin=R1-2
+Added Pin To Net: NetName=R_LED Pin=U1-43
+Added Net: Name=R_LED
+Added Pin To Net: NetName=SWCLK Pin=P1-3
+Added Pin To Net: NetName=SWCLK Pin=U1-36
+Added Net: Name=SWCLK
+Added Pin To Net: NetName=SWDIO Pin=P1-2
+Added Pin To Net: NetName=SWDIO Pin=U1-35
+Added Net: Name=SWDIO
+Added Pin To Net: NetName=USART_RX Pin=P2-3
+Added Pin To Net: NetName=USART_RX Pin=U1-14
+Added Net: Name=USART_RX
+Added Pin To Net: NetName=USART_TX Pin=P2-2
+Added Pin To Net: NetName=USART_TX Pin=U1-13
+Added Net: Name=USART_TX
+Added Pin To Net: NetName=VBUS Pin=U1-16
+Added Pin To Net: NetName=VBUS Pin=U2-21
+Added Net: Name=VBUS
+Added Pin To Net: NetName=VCC_5_OR_12V_SW_GPIO Pin=Q1-1
+Added Pin To Net: NetName=VCC_5_OR_12V_SW_GPIO Pin=R2-2
+Added Pin To Net: NetName=VCC_5_OR_12V_SW_GPIO Pin=U1-42
+Added Net: Name=VCC_5_OR_12V_SW_GPIO
+Added Pin To Net: NetName=VCC Pin=C30-2
+Added Pin To Net: NetName=VCC Pin=C31-2
+Added Pin To Net: NetName=VCC Pin=L4-2
+Added Pin To Net: NetName=VCC Pin=R17-1
+Added Pin To Net: NetName=VCC Pin=R18-2
+Added Pin To Net: NetName=VCC Pin=R19-1
+Added Pin To Net: NetName=VCC Pin=R20-1
+Added Pin To Net: NetName=VCC Pin=R21-1
+Added Pin To Net: NetName=VCC Pin=R22-1
+Added Net: Name=VCC
+Added Pin To Net: NetName=VDDHV Pin=C5-2
+Added Pin To Net: NetName=VDDHV Pin=C12-1
+Added Pin To Net: NetName=VDDHV Pin=C13-2
+Added Pin To Net: NetName=VDDHV Pin=D1-2
+Added Pin To Net: NetName=VDDHV Pin=U2-9
+Added Pin To Net: NetName=VDDHV Pin=U2-14
+Added Net: Name=VDDHV
+Added Class: Name=SCH1
+Added Class: Name=SCH2
